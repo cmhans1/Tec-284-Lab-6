@@ -80,4 +80,6 @@ void loop() {
   else {
     Serial.println("error opening datalog.txt");
   }
-  }
+  }<img width="1175" height="718" alt="Screenshot 2025-09-09 145804" src="https://github.com/user-attachments/assets/3b5bae55-b511-4668-a2d8-8ab0fdd234fd" />
+<img width="1175" height="718" alt="Screenshot 2025-09-09 145804" src="https://github.com/user-attachments/assets/f5de063e-fe3e-4d99-8bc6-3118c96f9501" />
+
